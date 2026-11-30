@@ -1,19 +1,45 @@
 {
- "last_bar_date": "2026-11-26",
- "flat_bar_share": 0.073,
- "placeholders_dropped": 195,
+ "last_bar_date": "2026-11-30",
+ "flat_bar_share": 0.083,
+ "placeholders_dropped": 206,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-11-27T19:35:01Z",
- "twii_close": 39151.80859375,
- "twii_ma60": 45253.28404947917,
+ "finished_utc": "2026-11-30T22:59:36Z",
+ "twii_close": 39308.078125,
+ "twii_ma60": 45136.227864583336,
  "twii_above_ma60": false,
- "sp500_overnight_pct": 1.5970202713969872,
+ "sp500_overnight_pct": 0.6473423680819268,
  "size_mult": 0.75,
- "vix": 23.809999465942383,
+ "vix": 21.959999084472656,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1987,
  "stocks_fetched": 1974,
- "new_signals": [],
- "ledger_rows": 310
+ "new_signals": [
+  {
+   "strategy": "V8",
+   "code": "2207",
+   "name": "和泰車"
+  },
+  {
+   "strategy": "V10",
+   "code": "2603",
+   "name": "長榮"
+  },
+  {
+   "strategy": "V10",
+   "code": "3701",
+   "name": "大眾控"
+  },
+  {
+   "strategy": "V8",
+   "code": "3293",
+   "name": "鈊象電子股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "3609",
+   "name": "三一東林科技股份有限公司"
+  }
+ ],
+ "ledger_rows": 315
 }
