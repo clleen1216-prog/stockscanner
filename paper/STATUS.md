@@ -2,21 +2,22 @@
 
 **State: COLLECTING** (gate G1 not open yet)
 
-As of 2026-11-01. Gate G1 opens on or after 2027-04-22 with at least 100 closed trades and 40 signal dates. Paper trading only.
+As of 2026-12-01. Gate G1 opens on or after 2027-04-22 with at least 100 closed trades and 40 signal dates. Paper trading only.
 
 ## Progress
-- Closed trades in the capped sleeve: **2 / 100**
-- Distinct signal dates: **1 / 40**
+- Closed trades in the capped sleeve: **29 / 100**
+- Distinct signal dates: **12 / 40**
 - Open trades: 10
+- Pace: about 1.49 trades finish per trading day with 10 slots, so roughly 48 more trading days to 100 closed trades
 
 ## Checks (what GRADUATE needs)
 | Check | Result | Value |
 |---|---|---|
-| Average result per trade above 0R | not yet | -0.720R |
-| Clustered t at least 1.65 | not yet | t = 0.00 |
-| Beats the TAIEX over the same holding windows | not yet | -5.75% per trade |
-| Beats random entry with the same exit rules | not yet | -0.720R vs -0.190R (coverage 100%) |
-| At least 20 bull-regime trades with average above 0R | not yet | 0 trades |
+| Average result per trade above 0R | not yet | -0.548R |
+| Clustered t at least 1.65 | not yet | t = -6.60 |
+| Beats the TAIEX over the same holding windows | not yet | -0.15% per trade |
+| Beats random entry with the same exit rules | not yet | -0.548R vs -0.439R (coverage 100%) |
+| At least 20 bull-regime trades with average above 0R | not yet | 1 trades, -0.356R |
 
 Until the gate opens these checks are informational; the early numbers swing a lot on few trades.
 
