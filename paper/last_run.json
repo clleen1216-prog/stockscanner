@@ -1,19 +1,70 @@
 {
- "last_bar_date": "2026-12-03",
- "flat_bar_share": 0.085,
- "placeholders_dropped": 231,
+ "last_bar_date": "2026-12-07",
+ "flat_bar_share": 0.073,
+ "placeholders_dropped": 251,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-04T19:10:10Z",
- "twii_close": 42043.08984375,
- "twii_ma60": 44817.14661458333,
+ "finished_utc": "2026-12-07T23:18:31Z",
+ "twii_close": 40963.4609375,
+ "twii_ma60": 44724.018815104166,
  "twii_above_ma60": false,
- "sp500_overnight_pct": -1.463008243905517,
+ "sp500_overnight_pct": -1.0213659311424927,
  "size_mult": 0.75,
- "vix": 20.969999313354492,
+ "vix": 23.260000228881836,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1987,
  "stocks_fetched": 1974,
- "new_signals": [],
- "ledger_rows": 340
+ "new_signals": [
+  {
+   "strategy": "V10",
+   "code": "3029",
+   "name": "零壹"
+  },
+  {
+   "strategy": "V8",
+   "code": "5521",
+   "name": "工信"
+  },
+  {
+   "strategy": "V8",
+   "code": "4174",
+   "name": "台灣浩鼎生技股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "4174",
+   "name": "台灣浩鼎生技股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "6245",
+   "name": "立端科技股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "6690",
+   "name": "安碁資訊股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "6690",
+   "name": "安碁資訊股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "6690",
+   "name": "安碁資訊股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "8099",
+   "name": "大同世界科技股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "8099",
+   "name": "大同世界科技股份有限公司"
+  }
+ ],
+ "ledger_rows": 350
 }
