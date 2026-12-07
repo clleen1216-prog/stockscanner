@@ -3,7 +3,7 @@
  "flat_bar_share": 0.073,
  "placeholders_dropped": 251,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-07T23:18:31Z",
+ "finished_utc": "2026-12-07T23:56:17Z",
  "twii_close": 40963.4609375,
  "twii_ma60": 44724.018815104166,
  "twii_above_ma60": false,
@@ -14,57 +14,6 @@
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1987,
  "stocks_fetched": 1974,
- "new_signals": [
-  {
-   "strategy": "V10",
-   "code": "3029",
-   "name": "零壹"
-  },
-  {
-   "strategy": "V8",
-   "code": "5521",
-   "name": "工信"
-  },
-  {
-   "strategy": "V8",
-   "code": "4174",
-   "name": "台灣浩鼎生技股份有限公司"
-  },
-  {
-   "strategy": "V11",
-   "code": "4174",
-   "name": "台灣浩鼎生技股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "6245",
-   "name": "立端科技股份有限公司"
-  },
-  {
-   "strategy": "V8",
-   "code": "6690",
-   "name": "安碁資訊股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "6690",
-   "name": "安碁資訊股份有限公司"
-  },
-  {
-   "strategy": "V11",
-   "code": "6690",
-   "name": "安碁資訊股份有限公司"
-  },
-  {
-   "strategy": "V8",
-   "code": "8099",
-   "name": "大同世界科技股份有限公司"
-  },
-  {
-   "strategy": "V11",
-   "code": "8099",
-   "name": "大同世界科技股份有限公司"
-  }
- ],
+ "new_signals": [],
  "ledger_rows": 350
 }
