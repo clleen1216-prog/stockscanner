@@ -1,9 +1,9 @@
 {
- "last_bar_date": "2026-12-07",
- "flat_bar_share": 0.073,
- "placeholders_dropped": 251,
+ "last_bar_date": "2026-12-08",
+ "flat_bar_share": 0.081,
+ "placeholders_dropped": 260,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-08T21:38:28Z",
+ "finished_utc": "2026-12-08T22:03:03Z",
  "twii_close": 38886.28125,
  "twii_ma60": 44583.35234375,
  "twii_above_ma60": false,
@@ -14,6 +14,42 @@
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1987,
  "stocks_fetched": 1974,
- "new_signals": [],
- "ledger_rows": 350
+ "new_signals": [
+  {
+   "strategy": "V6",
+   "code": "1229",
+   "name": "聯華"
+  },
+  {
+   "strategy": "V11",
+   "code": "1476",
+   "name": "儒鴻"
+  },
+  {
+   "strategy": "V10",
+   "code": "3701",
+   "name": "大眾控"
+  },
+  {
+   "strategy": "V6",
+   "code": "7799",
+   "name": "禾榮科"
+  },
+  {
+   "strategy": "V8",
+   "code": "4198",
+   "name": "欣大健康投資控股股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "6667",
+   "name": "信紘科技股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "6811",
+   "name": "宏碁資訊服務股份有限公司"
+  }
+ ],
+ "ledger_rows": 357
 }
