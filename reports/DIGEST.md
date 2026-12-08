@@ -2,11 +2,11 @@
 
 Paper trading only. No real money. Research, not investment advice.
 
-Last run finished: 2026-12-07T23:18:31Z (UTC)
+Last run finished: 2026-12-08T21:38:28Z (UTC)
 
 ## Market state
-- TAIEX 40963 vs 60-day average 44724: **below (weak)**
-- S&P 500 overnight: -1.02%
+- TAIEX 38886 vs 60-day average 44583: **below (weak)**
+- S&P 500 overnight: +0.48%
 - Macro position multiplier: x0.75 (only ever shrinks size)
 
 ## Pipeline health
@@ -28,10 +28,7 @@ A strategy needs 100 closed trades before any verdict. The decision rules are in
 - State: **COLLECTING** as of 2026-12-01 (gate G1 not open yet)
 - Capped sleeve: 29 closed trades, 12 signal dates
 
-## New signals today (10), simulated entry at next open
-- V8: 5521 工信, 4174 台灣浩鼎生技股份有限公司, 6690 安碁資訊股份有限公司, 8099 大同世界科技股份有限公司
-- V10: 3029 零壹, 6245 立端科技股份有限公司, 6690 安碁資訊股份有限公司
-- V11: 4174 台灣浩鼎生技股份有限公司, 6690 安碁資訊股份有限公司, 8099 大同世界科技股份有限公司
-- Picked by more than one strategy (not independent evidence): 4174, 6690, 8099
+## New signals today (0), simulated entry at next open
+- None
 
 Full detail: paper/PAPER_REPORT.md
