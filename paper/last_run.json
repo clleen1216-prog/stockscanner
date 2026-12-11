@@ -1,11 +1,11 @@
 {
  "last_bar_date": "2026-12-11",
- "flat_bar_share": 0.094,
- "placeholders_dropped": 227,
+ "flat_bar_share": 0.077,
+ "placeholders_dropped": 224,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-11T02:57:19Z",
- "twii_close": 36763.3515625,
- "twii_ma60": 44014.00384114583,
+ "finished_utc": "2026-12-11T03:33:11Z",
+ "twii_close": 36978.96875,
+ "twii_ma60": 44017.5974609375,
  "twii_above_ma60": false,
  "sp500_overnight_pct": -2.913997868886109,
  "size_mult": 0.75,
@@ -16,40 +16,20 @@
  "stocks_fetched": 1972,
  "new_signals": [
   {
-   "strategy": "V6",
-   "code": "1210",
-   "name": "大成"
-  },
-  {
-   "strategy": "V6",
+   "strategy": "V10",
    "code": "6743",
    "name": "安普新"
   },
   {
    "strategy": "V10",
-   "code": "7799",
-   "name": "禾榮科"
-  },
-  {
-   "strategy": "V10",
-   "code": "4105",
-   "name": "台灣東洋藥品工業股份有限公司"
-  },
-  {
-   "strategy": "V8",
-   "code": "6150",
-   "name": "撼訊科技股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "6150",
-   "name": "撼訊科技股份有限公司"
+   "code": "3529",
+   "name": "力旺電子股份有限公司"
   },
   {
    "strategy": "V11",
-   "code": "6150",
-   "name": "撼訊科技股份有限公司"
+   "code": "8272",
+   "name": "全景軟體股份有限公司"
   }
  ],
- "ledger_rows": 367
+ "ledger_rows": 370
 }
