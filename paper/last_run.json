@@ -1,35 +1,30 @@
 {
  "last_bar_date": "2026-12-11",
- "flat_bar_share": 0.077,
- "placeholders_dropped": 224,
+ "flat_bar_share": 0.062,
+ "placeholders_dropped": 248,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-11T03:33:11Z",
- "twii_close": 36978.96875,
- "twii_ma60": 44017.5974609375,
+ "finished_utc": "2026-12-12T02:53:09Z",
+ "twii_close": 36814.390625,
+ "twii_ma60": 44014.8544921875,
  "twii_above_ma60": false,
- "sp500_overnight_pct": -2.913997868886109,
+ "sp500_overnight_pct": 0.2781509038466634,
  "size_mult": 0.75,
- "vix": 26.229999542236328,
+ "vix": 23.25,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1985,
  "stocks_fetched": 1972,
  "new_signals": [
   {
-   "strategy": "V10",
-   "code": "6743",
-   "name": "安普新"
+   "strategy": "V6",
+   "code": "4155",
+   "name": "訊映"
   },
   {
    "strategy": "V10",
-   "code": "3529",
-   "name": "力旺電子股份有限公司"
-  },
-  {
-   "strategy": "V11",
-   "code": "8272",
-   "name": "全景軟體股份有限公司"
+   "code": "3564",
+   "name": "其陽科技股份有限公司"
   }
  ],
- "ledger_rows": 370
+ "ledger_rows": 372
 }
