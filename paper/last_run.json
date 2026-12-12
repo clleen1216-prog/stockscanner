@@ -3,7 +3,7 @@
  "flat_bar_share": 0.062,
  "placeholders_dropped": 248,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-12T02:53:09Z",
+ "finished_utc": "2026-12-12T03:29:05Z",
  "twii_close": 36814.390625,
  "twii_ma60": 44014.8544921875,
  "twii_above_ma60": false,
@@ -14,17 +14,6 @@
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1985,
  "stocks_fetched": 1972,
- "new_signals": [
-  {
-   "strategy": "V6",
-   "code": "4155",
-   "name": "訊映"
-  },
-  {
-   "strategy": "V10",
-   "code": "3564",
-   "name": "其陽科技股份有限公司"
-  }
- ],
+ "new_signals": [],
  "ledger_rows": 372
 }
