@@ -2,16 +2,16 @@
 
 Paper trading only. No real money. Research, not investment advice.
 
-Last run finished: 2026-12-12T02:53:09Z (UTC)
+Last run finished: 2026-12-15T07:05:18Z (UTC)
 
 ## Market state
-- TAIEX 36814 vs 60-day average 44015: **below (weak)**
-- S&P 500 overnight: +0.28%
+- TAIEX 36102 vs 60-day average 43711: **below (weak)**
+- S&P 500 overnight: -1.15%
 - Macro position multiplier: x0.75 (only ever shrinks size)
 
 ## Pipeline health
-- Price data: 1972 of 1985 stocks usable
-- Latest price bar: 2026-12-11; 6.2% of stocks closed exactly at their open
+- Price data: 1973 of 1986 stocks usable
+- Latest price bar: 2026-12-15; 10.0% of stocks closed exactly at their open
 - Fed liquidity feed: **NOT WORKING** (FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError("HTTPSConnec))
 
 ## Paper strategies
@@ -19,17 +19,19 @@ A strategy needs 100 closed trades before any verdict. The decision rules are in
 
 | Strategy | Signals | Open | Closed | Progress |
 |---|---|---|---|---|
-| V6 | 23 | 6 | 17 | 17/100 |
-| V8 | 114 | 19 | 91 | 91/100 |
-| V10 | 137 | 22 | 114 | 114/100 |
-| V11 | 98 | 19 | 72 | 72/100 |
+| V6 | 23 | 5 | 18 | 18/100 |
+| V8 | 117 | 20 | 93 | 93/100 |
+| V10 | 139 | 21 | 117 | 117/100 |
+| V11 | 100 | 19 | 74 | 74/100 |
 
 ## Gate
 - State: **COLLECTING** as of 2026-12-01 (gate G1 not open yet)
 - Capped sleeve: 29 closed trades, 12 signal dates
 
-## New signals today (2), simulated entry at next open
-- V6: 4155 訊映
-- V10: 3564 其陽科技股份有限公司
+## New signals today (7), simulated entry at next open
+- V8: 6221 晉泰科技股份有限公司, 7717 英屬開曼群島商萊德光電(股)公司, 7767 仁大資訊股份有限公司
+- V10: 6416 瑞祺電通, 6697 東捷資訊服務股份有限公司
+- V11: 4198 欣大健康投資控股股份有限公司, 7767 仁大資訊股份有限公司
+- Picked by more than one strategy (not independent evidence): 7767
 
 Full detail: paper/PAPER_REPORT.md
