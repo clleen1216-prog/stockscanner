@@ -1,19 +1,65 @@
 {
- "last_bar_date": "2026-12-15",
- "flat_bar_share": 0.1,
- "placeholders_dropped": 210,
+ "last_bar_date": "2026-12-16",
+ "flat_bar_share": 0.103,
+ "placeholders_dropped": 213,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-15T07:46:45Z",
- "twii_close": 36102.05859375,
- "twii_ma60": 43710.79153645833,
+ "finished_utc": "2026-12-16T04:36:59Z",
+ "twii_close": 36679.03125,
+ "twii_ma60": 43720.40774739583,
  "twii_above_ma60": false,
- "sp500_overnight_pct": -1.1546544259772085,
+ "sp500_overnight_pct": -1.3045897701549625,
  "size_mult": 0.75,
- "vix": 24.610000610351562,
+ "vix": 25.399999618530273,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1986,
  "stocks_fetched": 1973,
- "new_signals": [],
- "ledger_rows": 379
+ "new_signals": [
+  {
+   "strategy": "V8",
+   "code": "2471",
+   "name": "資通"
+  },
+  {
+   "strategy": "V11",
+   "code": "2471",
+   "name": "資通"
+  },
+  {
+   "strategy": "V8",
+   "code": "3661",
+   "name": "世芯-KY"
+  },
+  {
+   "strategy": "V11",
+   "code": "3661",
+   "name": "世芯-KY"
+  },
+  {
+   "strategy": "V11",
+   "code": "6416",
+   "name": "瑞祺電通"
+  },
+  {
+   "strategy": "V10",
+   "code": "3147",
+   "name": "大綜電腦系統股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "6241",
+   "name": "鑫永洋科技股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "6418",
+   "name": "詠昇電子股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "7717",
+   "name": "英屬開曼群島商萊德光電(股)公司"
+  }
+ ],
+ "ledger_rows": 388
 }
