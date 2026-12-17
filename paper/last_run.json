@@ -3,28 +3,17 @@
  "flat_bar_share": 0.071,
  "placeholders_dropped": 231,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-17T16:05:40Z",
- "twii_close": 38267.23046875,
- "twii_ma60": 43427.40572916667,
+ "finished_utc": "2026-12-17T16:39:36Z",
+ "twii_close": 36866.51953125,
+ "twii_ma60": 43561.085221354166,
  "twii_above_ma60": false,
- "sp500_overnight_pct": 2.2504718224205744,
+ "sp500_overnight_pct": 2.6357572921383854,
  "size_mult": 0.75,
- "vix": 21.139999389648438,
+ "vix": 20.899999618530273,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1986,
  "stocks_fetched": 1973,
- "new_signals": [
-  {
-   "strategy": "V8",
-   "code": "2849",
-   "name": "安泰銀"
-  },
-  {
-   "strategy": "V10",
-   "code": "6752",
-   "name": "叡揚資訊股份有限公司"
-  }
- ],
+ "new_signals": [],
  "ledger_rows": 390
 }
