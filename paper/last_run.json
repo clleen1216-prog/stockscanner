@@ -3,103 +3,17 @@
  "flat_bar_share": 0.095,
  "placeholders_dropped": 234,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-18T16:01:59Z",
- "twii_close": 38437.37890625,
- "twii_ma60": 43281.682877604166,
+ "finished_utc": "2026-12-18T16:21:13Z",
+ "twii_close": 38267.23046875,
+ "twii_ma60": 43427.40572916667,
  "twii_above_ma60": false,
- "sp500_overnight_pct": 1.0470235476998324,
+ "sp500_overnight_pct": 1.2939459734302439,
  "size_mult": 1.0,
- "vix": 18.690000534057617,
+ "vix": 18.389999389648438,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1990,
  "stocks_fetched": 1975,
- "new_signals": [
-  {
-   "strategy": "V8",
-   "code": "3029",
-   "name": "零壹"
-  },
-  {
-   "strategy": "V11",
-   "code": "3029",
-   "name": "零壹"
-  },
-  {
-   "strategy": "V10",
-   "code": "3715",
-   "name": "定穎投控"
-  },
-  {
-   "strategy": "V11",
-   "code": "4571",
-   "name": "鈞興-KY"
-  },
-  {
-   "strategy": "V8",
-   "code": "5203",
-   "name": "訊連"
-  },
-  {
-   "strategy": "V10",
-   "code": "5521",
-   "name": "工信"
-  },
-  {
-   "strategy": "V11",
-   "code": "6183",
-   "name": "關貿"
-  },
-  {
-   "strategy": "V8",
-   "code": "6416",
-   "name": "瑞祺電通"
-  },
-  {
-   "strategy": "V8",
-   "code": "3293",
-   "name": "鈊象電子股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "3691",
-   "name": "碩禾電子材料股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "4533",
-   "name": "協易機械工業股份有限公司"
-  },
-  {
-   "strategy": "V8",
-   "code": "5212",
-   "name": "凌網科技股份有限公司"
-  },
-  {
-   "strategy": "V11",
-   "code": "6221",
-   "name": "晉泰科技股份有限公司"
-  },
-  {
-   "strategy": "V8",
-   "code": "6697",
-   "name": "東捷資訊服務股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "8234",
-   "name": "新漢股份有限公司"
-  },
-  {
-   "strategy": "V8",
-   "code": "8272",
-   "name": "全景軟體股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "8272",
-   "name": "全景軟體股份有限公司"
-  }
- ],
+ "new_signals": [],
  "ledger_rows": 407
 }
