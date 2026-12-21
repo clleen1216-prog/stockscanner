@@ -3,93 +3,17 @@
  "flat_bar_share": 0.088,
  "placeholders_dropped": 236,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-21T19:28:09Z",
+ "finished_utc": "2026-12-21T19:56:01Z",
  "twii_close": 38437.37890625,
  "twii_ma60": 43281.682877604166,
  "twii_above_ma60": false,
- "sp500_overnight_pct": 0.49333503821675784,
+ "sp500_overnight_pct": 0.4712861339209118,
  "size_mult": 1.0,
- "vix": 17.149999618530273,
+ "vix": 17.110000610351562,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1994,
  "stocks_fetched": 1977,
- "new_signals": [
-  {
-   "strategy": "V10",
-   "code": "2207",
-   "name": "和泰車"
-  },
-  {
-   "strategy": "V10",
-   "code": "2504",
-   "name": "國產"
-  },
-  {
-   "strategy": "V10",
-   "code": "2849",
-   "name": "安泰銀"
-  },
-  {
-   "strategy": "V8",
-   "code": "4155",
-   "name": "訊映"
-  },
-  {
-   "strategy": "V10",
-   "code": "4155",
-   "name": "訊映"
-  },
-  {
-   "strategy": "V10",
-   "code": "4571",
-   "name": "鈞興-KY"
-  },
-  {
-   "strategy": "V10",
-   "code": "4576",
-   "name": "大銀微系統"
-  },
-  {
-   "strategy": "V11",
-   "code": "4576",
-   "name": "大銀微系統"
-  },
-  {
-   "strategy": "V8",
-   "code": "3147",
-   "name": "大綜電腦系統股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "3491",
-   "name": "昇達科技股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "4561",
-   "name": "健椿工業股份有限公司"
-  },
-  {
-   "strategy": "V8",
-   "code": "6241",
-   "name": "鑫永洋科技股份有限公司"
-  },
-  {
-   "strategy": "V11",
-   "code": "6241",
-   "name": "鑫永洋科技股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "6609",
-   "name": "台灣瀧澤科技股份有限公司"
-  },
-  {
-   "strategy": "V11",
-   "code": "6938",
-   "name": "藍新資訊股份有限公司"
-  }
- ],
+ "new_signals": [],
  "ledger_rows": 422
 }
