@@ -1,19 +1,120 @@
 {
- "last_bar_date": "2026-12-18",
- "flat_bar_share": 0.088,
- "placeholders_dropped": 236,
+ "last_bar_date": "2026-12-21",
+ "flat_bar_share": 0.09,
+ "placeholders_dropped": 247,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-21T19:56:01Z",
- "twii_close": 38437.37890625,
- "twii_ma60": 43281.682877604166,
+ "finished_utc": "2026-12-22T17:14:20Z",
+ "twii_close": 39520.69140625,
+ "twii_ma60": 43145.0470703125,
  "twii_above_ma60": false,
- "sp500_overnight_pct": 0.4712861339209118,
+ "sp500_overnight_pct": -0.8424113086901386,
  "size_mult": 1.0,
- "vix": 17.110000610351562,
+ "vix": 17.530000686645508,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1994,
  "stocks_fetched": 1977,
- "new_signals": [],
- "ledger_rows": 422
+ "new_signals": [
+  {
+   "strategy": "V8",
+   "code": "1232",
+   "name": "大統益"
+  },
+  {
+   "strategy": "V8",
+   "code": "2480",
+   "name": "敦陽科"
+  },
+  {
+   "strategy": "V11",
+   "code": "2480",
+   "name": "敦陽科"
+  },
+  {
+   "strategy": "V8",
+   "code": "3703",
+   "name": "欣陸"
+  },
+  {
+   "strategy": "V8",
+   "code": "4576",
+   "name": "大銀微系統"
+  },
+  {
+   "strategy": "V6",
+   "code": "4961",
+   "name": "天鈺"
+  },
+  {
+   "strategy": "V10",
+   "code": "5388",
+   "name": "中磊"
+  },
+  {
+   "strategy": "V8",
+   "code": "6183",
+   "name": "關貿"
+  },
+  {
+   "strategy": "V8",
+   "code": "3227",
+   "name": "原相科技股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "3227",
+   "name": "原相科技股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "5212",
+   "name": "凌網科技股份有限公司"
+  },
+  {
+   "strategy": "V6",
+   "code": "6146",
+   "name": "耕興股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "6263",
+   "name": "普萊德科技股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "6752",
+   "name": "叡揚資訊股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "6752",
+   "name": "叡揚資訊股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "6874",
+   "name": "倍力資訊股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "6874",
+   "name": "倍力資訊股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "7714",
+   "name": "創泓科技股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "7714",
+   "name": "創泓科技股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "7819",
+   "name": "精誠金融科技股份有限公司"
+  }
+ ],
+ "ledger_rows": 442
 }
