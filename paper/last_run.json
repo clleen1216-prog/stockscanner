@@ -1,19 +1,135 @@
 {
- "last_bar_date": "2026-12-21",
- "flat_bar_share": 0.09,
- "placeholders_dropped": 247,
+ "last_bar_date": "2026-12-22",
+ "flat_bar_share": 0.111,
+ "placeholders_dropped": 285,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-22T17:40:03Z",
+ "finished_utc": "2026-12-23T16:56:10Z",
  "twii_close": 39520.69140625,
  "twii_ma60": 43145.0470703125,
  "twii_above_ma60": false,
- "sp500_overnight_pct": -0.9488156331638686,
+ "sp500_overnight_pct": -0.2637086508077813,
  "size_mult": 1.0,
- "vix": 18.010000228881836,
+ "vix": 16.350000381469727,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
- "stocks_listed": 1994,
+ "stocks_listed": 1995,
  "stocks_fetched": 1977,
- "new_signals": [],
- "ledger_rows": 442
+ "new_signals": [
+  {
+   "strategy": "V6",
+   "code": "1712",
+   "name": "興農"
+  },
+  {
+   "strategy": "V10",
+   "code": "2033",
+   "name": "佳大"
+  },
+  {
+   "strategy": "V8",
+   "code": "2548",
+   "name": "華固"
+  },
+  {
+   "strategy": "V11",
+   "code": "3051",
+   "name": "力特"
+  },
+  {
+   "strategy": "V8",
+   "code": "3704",
+   "name": "合勤控"
+  },
+  {
+   "strategy": "V10",
+   "code": "3704",
+   "name": "合勤控"
+  },
+  {
+   "strategy": "V11",
+   "code": "3704",
+   "name": "合勤控"
+  },
+  {
+   "strategy": "V10",
+   "code": "6183",
+   "name": "關貿"
+  },
+  {
+   "strategy": "V6",
+   "code": "6446",
+   "name": "藥華藥"
+  },
+  {
+   "strategy": "V10",
+   "code": "6526",
+   "name": "達發"
+  },
+  {
+   "strategy": "V8",
+   "code": "6579",
+   "name": "研揚"
+  },
+  {
+   "strategy": "V11",
+   "code": "3529",
+   "name": "力旺電子股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "4561",
+   "name": "健椿工業股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "4561",
+   "name": "健椿工業股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "5212",
+   "name": "凌網科技股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "5212",
+   "name": "凌網科技股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "5490",
+   "name": "同亨科技股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "5490",
+   "name": "同亨科技股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "6263",
+   "name": "普萊德科技股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "6263",
+   "name": "普萊德科技股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "6423",
+   "name": "億而得微電子股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "6423",
+   "name": "億而得微電子股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "6938",
+   "name": "藍新資訊股份有限公司"
+  }
+ ],
+ "ledger_rows": 465
 }
