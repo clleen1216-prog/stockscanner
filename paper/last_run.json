@@ -3,53 +3,17 @@
  "flat_bar_share": 0.078,
  "placeholders_dropped": 301,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-24T16:52:21Z",
+ "finished_utc": "2026-12-24T17:22:49Z",
  "twii_close": 37271.12890625,
  "twii_ma60": 42811.399674479166,
  "twii_above_ma60": false,
- "sp500_overnight_pct": 0.5989062966856418,
+ "sp500_overnight_pct": 0.7039420503347049,
  "size_mult": 1.0,
- "vix": 14.9399995803833,
+ "vix": 14.960000038146973,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1994,
  "stocks_fetched": 1976,
- "new_signals": [
-  {
-   "strategy": "V11",
-   "code": "2548",
-   "name": "華固"
-  },
-  {
-   "strategy": "V11",
-   "code": "5203",
-   "name": "訊連"
-  },
-  {
-   "strategy": "V10",
-   "code": "6446",
-   "name": "藥華藥"
-  },
-  {
-   "strategy": "V10",
-   "code": "6782",
-   "name": "視陽"
-  },
-  {
-   "strategy": "V8",
-   "code": "4105",
-   "name": "台灣東洋藥品工業股份有限公司"
-  },
-  {
-   "strategy": "V8",
-   "code": "7819",
-   "name": "精誠金融科技股份有限公司"
-  },
-  {
-   "strategy": "V11",
-   "code": "7819",
-   "name": "精誠金融科技股份有限公司"
-  }
- ],
+ "new_signals": [],
  "ledger_rows": 472
 }
