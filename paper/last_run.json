@@ -1,19 +1,35 @@
 {
- "last_bar_date": "2026-12-23",
- "flat_bar_share": 0.078,
- "placeholders_dropped": 301,
+ "last_bar_date": "2026-12-24",
+ "flat_bar_share": 0.113,
+ "placeholders_dropped": 291,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-24T17:22:49Z",
- "twii_close": 37271.12890625,
- "twii_ma60": 42811.399674479166,
+ "finished_utc": "2026-12-25T16:54:17Z",
+ "twii_close": 38040.01953125,
+ "twii_ma60": 42644.989973958334,
  "twii_above_ma60": false,
- "sp500_overnight_pct": 0.7039420503347049,
+ "sp500_overnight_pct": 0.7114001711992834,
  "size_mult": 1.0,
- "vix": 14.960000038146973,
+ "vix": 14.819999694824219,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1994,
- "stocks_fetched": 1976,
- "new_signals": [],
- "ledger_rows": 472
+ "stocks_fetched": 1977,
+ "new_signals": [
+  {
+   "strategy": "V10",
+   "code": "5522",
+   "name": "遠雄"
+  },
+  {
+   "strategy": "V8",
+   "code": "4744",
+   "name": "皇將科技股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "8234",
+   "name": "新漢股份有限公司"
+  }
+ ],
+ "ledger_rows": 475
 }
