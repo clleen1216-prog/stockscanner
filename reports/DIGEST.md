@@ -2,11 +2,11 @@
 
 Paper trading only. No real money. Research, not investment advice.
 
-Last run finished: 2026-12-25T16:54:17Z (UTC)
+Last run finished: 2026-12-28T20:22:45Z (UTC)
 
 ## Market state
 - TAIEX 38040 vs 60-day average 42645: **below (weak)**
-- S&P 500 overnight: +0.71%
+- S&P 500 overnight: -0.15%
 - Macro position multiplier: x1.0 (only ever shrinks size)
 
 ## Pipeline health
@@ -28,9 +28,7 @@ A strategy needs 100 closed trades before any verdict. The decision rules are in
 - State: **COLLECTING** as of 2026-12-01 (gate G1 not open yet)
 - Capped sleeve: 29 closed trades, 12 signal dates
 
-## New signals today (3), simulated entry at next open
-- V8: 4744 皇將科技股份有限公司
-- V10: 5522 遠雄
-- V11: 8234 新漢股份有限公司
+## New signals today (0), simulated entry at next open
+- None
 
 Full detail: paper/PAPER_REPORT.md
