@@ -3,63 +3,17 @@
  "flat_bar_share": 0.103,
  "placeholders_dropped": 283,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-29T17:36:26Z",
+ "finished_utc": "2026-12-29T18:06:07Z",
  "twii_close": 37870.33984375,
  "twii_ma60": 42482.2962890625,
  "twii_above_ma60": false,
- "sp500_overnight_pct": -0.4034276309853091,
+ "sp500_overnight_pct": -0.36326059455770165,
  "size_mult": 1.0,
- "vix": 15.800000190734863,
+ "vix": 15.760000228881836,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1997,
  "stocks_fetched": 1980,
- "new_signals": [
-  {
-   "strategy": "V8",
-   "code": "2033",
-   "name": "佳大"
-  },
-  {
-   "strategy": "V8",
-   "code": "2397",
-   "name": "友通"
-  },
-  {
-   "strategy": "V8",
-   "code": "3596",
-   "name": "智易"
-  },
-  {
-   "strategy": "V11",
-   "code": "3596",
-   "name": "智易"
-  },
-  {
-   "strategy": "V8",
-   "code": "5388",
-   "name": "中磊"
-  },
-  {
-   "strategy": "V11",
-   "code": "5388",
-   "name": "中磊"
-  },
-  {
-   "strategy": "V10",
-   "code": "6957",
-   "name": "裕慶-KY"
-  },
-  {
-   "strategy": "V8",
-   "code": "3379",
-   "name": "彬台科技股份有限公司"
-  },
-  {
-   "strategy": "V8",
-   "code": "8937",
-   "name": "合騏工業股份有限公司"
-  }
- ],
+ "new_signals": [],
  "ledger_rows": 484
 }
