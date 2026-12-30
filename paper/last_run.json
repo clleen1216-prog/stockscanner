@@ -1,19 +1,65 @@
 {
- "last_bar_date": "2026-12-28",
- "flat_bar_share": 0.103,
- "placeholders_dropped": 283,
+ "last_bar_date": "2026-12-29",
+ "flat_bar_share": 0.085,
+ "placeholders_dropped": 13,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-29T18:06:07Z",
- "twii_close": 37870.33984375,
- "twii_ma60": 42482.2962890625,
+ "finished_utc": "2026-12-30T20:13:52Z",
+ "twii_close": 38774.44140625,
+ "twii_ma60": 42329.534830729164,
  "twii_above_ma60": false,
- "sp500_overnight_pct": -0.36326059455770165,
+ "sp500_overnight_pct": -1.159679541567471,
  "size_mult": 1.0,
- "vix": 15.760000228881836,
+ "vix": 17.1200008392334,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
- "stocks_listed": 1997,
- "stocks_fetched": 1980,
- "new_signals": [],
- "ledger_rows": 484
+ "stocks_listed": 1091,
+ "stocks_fetched": 1081,
+ "new_signals": [
+  {
+   "strategy": "V6",
+   "code": "2023",
+   "name": "燁輝"
+  },
+  {
+   "strategy": "V10",
+   "code": "2023",
+   "name": "燁輝"
+  },
+  {
+   "strategy": "V6",
+   "code": "2609",
+   "name": "陽明"
+  },
+  {
+   "strategy": "V10",
+   "code": "3051",
+   "name": "力特"
+  },
+  {
+   "strategy": "V11",
+   "code": "4540",
+   "name": "全球傳動"
+  },
+  {
+   "strategy": "V8",
+   "code": "6166",
+   "name": "凌華"
+  },
+  {
+   "strategy": "V8",
+   "code": "9935",
+   "name": "慶豐富"
+  },
+  {
+   "strategy": "V10",
+   "code": "9935",
+   "name": "慶豐富"
+  },
+  {
+   "strategy": "V11",
+   "code": "9935",
+   "name": "慶豐富"
+  }
+ ],
+ "ledger_rows": 493
 }
