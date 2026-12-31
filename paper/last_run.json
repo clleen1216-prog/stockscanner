@@ -3,98 +3,17 @@
  "flat_bar_share": 0.122,
  "placeholders_dropped": 311,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-31T17:34:01Z",
+ "finished_utc": "2026-12-31T18:00:57Z",
  "twii_close": 39075.91015625,
  "twii_ma60": 42174.908528645836,
  "twii_above_ma60": false,
- "sp500_overnight_pct": -1.2451856632817115,
+ "sp500_overnight_pct": -1.5241173219283977,
  "size_mult": 1.0,
- "vix": 18.760000228881836,
+ "vix": 19.329999923706055,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1997,
  "stocks_fetched": 1980,
- "new_signals": [
-  {
-   "strategy": "V6",
-   "code": "2027",
-   "name": "大成鋼"
-  },
-  {
-   "strategy": "V10",
-   "code": "2412",
-   "name": "中華電"
-  },
-  {
-   "strategy": "V11",
-   "code": "2453",
-   "name": "凌群"
-  },
-  {
-   "strategy": "V11",
-   "code": "2466",
-   "name": "冠西電"
-  },
-  {
-   "strategy": "V10",
-   "code": "2480",
-   "name": "敦陽科"
-  },
-  {
-   "strategy": "V6",
-   "code": "2603",
-   "name": "長榮"
-  },
-  {
-   "strategy": "V11",
-   "code": "5258",
-   "name": "虹堡"
-  },
-  {
-   "strategy": "V8",
-   "code": "6214",
-   "name": "精誠"
-  },
-  {
-   "strategy": "V11",
-   "code": "6214",
-   "name": "精誠"
-  },
-  {
-   "strategy": "V8",
-   "code": "3691",
-   "name": "碩禾電子材料股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "3691",
-   "name": "碩禾電子材料股份有限公司"
-  },
-  {
-   "strategy": "V10",
-   "code": "4953",
-   "name": "緯致科技股份有限公司"
-  },
-  {
-   "strategy": "V8",
-   "code": "6811",
-   "name": "宏碁資訊服務股份有限公司"
-  },
-  {
-   "strategy": "V11",
-   "code": "6811",
-   "name": "宏碁資訊服務股份有限公司"
-  },
-  {
-   "strategy": "V8",
-   "code": "8099",
-   "name": "大同世界科技股份有限公司"
-  },
-  {
-   "strategy": "V11",
-   "code": "8099",
-   "name": "大同世界科技股份有限公司"
-  }
- ],
+ "new_signals": [],
  "ledger_rows": 509
 }
