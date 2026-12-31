@@ -2,16 +2,16 @@
 
 Paper trading only. No real money. Research, not investment advice.
 
-Last run finished: 2026-12-29T17:36:26Z (UTC)
+Last run finished: 2026-12-31T17:34:01Z (UTC)
 
 ## Market state
-- TAIEX 37870 vs 60-day average 42482: **below (weak)**
-- S&P 500 overnight: -0.40%
+- TAIEX 39076 vs 60-day average 42175: **below (weak)**
+- S&P 500 overnight: -1.25%
 - Macro position multiplier: x1.0 (only ever shrinks size)
 
 ## Pipeline health
 - Price data: 1980 of 1997 stocks usable
-- Latest price bar: 2026-12-28; 10.3% of stocks closed exactly at their open
+- Latest price bar: 2026-12-30; 12.2% of stocks closed exactly at their open
 - Fed liquidity feed: **NOT WORKING** (FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError("HTTPSConnec))
 
 ## Paper strategies
@@ -19,19 +19,20 @@ A strategy needs 100 closed trades before any verdict. The decision rules are in
 
 | Strategy | Signals | Open | Closed | Progress |
 |---|---|---|---|---|
-| V6 | 27 | 7 | 20 | 20/100 |
-| V8 | 156 | 39 | 111 | 111/100 |
-| V10 | 172 | 39 | 131 | 131/100 |
-| V11 | 129 | 34 | 87 | 87/100 |
+| V6 | 31 | 10 | 21 | 21/100 |
+| V8 | 162 | 40 | 116 | 116/100 |
+| V10 | 179 | 44 | 133 | 133/100 |
+| V11 | 137 | 37 | 92 | 92/100 |
 
 ## Gate
 - State: **COLLECTING** as of 2026-12-01 (gate G1 not open yet)
 - Capped sleeve: 29 closed trades, 12 signal dates
 
-## New signals today (9), simulated entry at next open
-- V8: 2033 佳大, 2397 友通, 3596 智易, 5388 中磊, 3379 彬台科技股份有限公司, 8937 合騏工業股份有限公司
-- V10: 6957 裕慶-KY
-- V11: 3596 智易, 5388 中磊
-- Picked by more than one strategy (not independent evidence): 3596, 5388
+## New signals today (16), simulated entry at next open
+- V6: 2027 大成鋼, 2603 長榮
+- V8: 6214 精誠, 3691 碩禾電子材料股份有限公司, 6811 宏碁資訊服務股份有限公司, 8099 大同世界科技股份有限公司
+- V10: 2412 中華電, 2480 敦陽科, 3691 碩禾電子材料股份有限公司, 4953 緯致科技股份有限公司
+- V11: 2453 凌群, 2466 冠西電, 5258 虹堡, 6214 精誠, 6811 宏碁資訊服務股份有限公司, 8099 大同世界科技股份有限公司
+- Picked by more than one strategy (not independent evidence): 3691, 6214, 6811, 8099
 
 Full detail: paper/PAPER_REPORT.md
