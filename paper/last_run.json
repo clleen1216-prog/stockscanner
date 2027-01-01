@@ -1,19 +1,120 @@
 {
- "last_bar_date": "2026-12-30",
- "flat_bar_share": 0.122,
- "placeholders_dropped": 311,
+ "last_bar_date": "2026-12-31",
+ "flat_bar_share": 0.098,
+ "placeholders_dropped": 310,
  "duplicate_days_resolved": 0,
- "finished_utc": "2026-12-31T18:00:57Z",
- "twii_close": 39075.91015625,
- "twii_ma60": 42174.908528645836,
+ "finished_utc": "2027-01-01T17:46:50Z",
+ "twii_close": 38835.26953125,
+ "twii_ma60": 42014.234049479164,
  "twii_above_ma60": false,
- "sp500_overnight_pct": -1.5241173219283977,
+ "sp500_overnight_pct": -0.8979147159510537,
  "size_mult": 1.0,
- "vix": 19.329999923706055,
+ "vix": 17.690000534057617,
  "fed_ok": false,
  "fed_error": "FredError: WALCL failed after 4 tries (csv ConnectionError: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Max retries exceeded with url: /graph/fredgraph.csv?id=WALCL (Caused by ReadTimeoutError(\"HTTPSConnec)",
  "stocks_listed": 1997,
  "stocks_fetched": 1980,
- "new_signals": [],
- "ledger_rows": 509
+ "new_signals": [
+  {
+   "strategy": "V6",
+   "code": "1216",
+   "name": "統一"
+  },
+  {
+   "strategy": "V8",
+   "code": "2379",
+   "name": "瑞昱"
+  },
+  {
+   "strategy": "V11",
+   "code": "2379",
+   "name": "瑞昱"
+  },
+  {
+   "strategy": "V8",
+   "code": "2603",
+   "name": "長榮"
+  },
+  {
+   "strategy": "V6",
+   "code": "2610",
+   "name": "華航"
+  },
+  {
+   "strategy": "V8",
+   "code": "3022",
+   "name": "威強電"
+  },
+  {
+   "strategy": "V10",
+   "code": "3022",
+   "name": "威強電"
+  },
+  {
+   "strategy": "V11",
+   "code": "3022",
+   "name": "威強電"
+  },
+  {
+   "strategy": "V10",
+   "code": "3533",
+   "name": "嘉澤"
+  },
+  {
+   "strategy": "V8",
+   "code": "4540",
+   "name": "全球傳動"
+  },
+  {
+   "strategy": "V10",
+   "code": "4540",
+   "name": "全球傳動"
+  },
+  {
+   "strategy": "V6",
+   "code": "6112",
+   "name": "邁達特"
+  },
+  {
+   "strategy": "V11",
+   "code": "6902",
+   "name": "GOGOLOOK"
+  },
+  {
+   "strategy": "V10",
+   "code": "6922",
+   "name": "宸曜科技股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "6938",
+   "name": "藍新資訊股份有限公司"
+  },
+  {
+   "strategy": "V8",
+   "code": "7714",
+   "name": "創泓科技股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "7714",
+   "name": "創泓科技股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "7819",
+   "name": "精誠金融科技股份有限公司"
+  },
+  {
+   "strategy": "V10",
+   "code": "8069",
+   "name": "元太科技工業股份有限公司"
+  },
+  {
+   "strategy": "V11",
+   "code": "8937",
+   "name": "合騏工業股份有限公司"
+  }
+ ],
+ "ledger_rows": 529
 }
