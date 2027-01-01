@@ -1,10 +1,10 @@
 {
  "state": "COLLECTING",
  "reason": "gate G1 not open yet",
- "asof": "2026-12-01",
- "n_closed": 29,
+ "asof": "2027-01-01",
+ "n_closed": 33,
  "n_open": 10,
- "n_dates": 12,
- "mean_R": -0.5480689655172413,
- "t_clustered": -6.59578892109538
+ "n_dates": 16,
+ "mean_R": -0.5010606060606061,
+ "t_clustered": -6.513380389510217
 }
